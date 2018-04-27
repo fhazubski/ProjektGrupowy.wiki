@@ -20,8 +20,15 @@ Jeżeli dobrze zgaduję należy wgrać program do PLC a przez VNC spróbować po
 4. Klikamy przycisk "Transfer" na pasku i czekamy.
 
 
-### Nie działa "View" -> "Debug Windows" -> "Watch"
+### Aktualna wartość zmiennych programu
 
 * W zakładce "Physical View" dwa razy klikamy pierwszy element i upewniamy się, że w "Cyclic #1 - [100 ms]" jest nasz program. Jeśli nie to klikamy prawym -> "Add Object..."
 * Otwieramy plik z kodem
 * Klikamy ikonkę "Monitor"
+
+
+### Ręczna modyfikacja wyjść
+
+1. Ustawiamy konfigurację na PLC
+1. W zakładce "Physical View" wybieramy odpowiedni moduł. Powinien to być "X20DC4395"
+1. Wpisujemy wartości interesujących nas wyjść
