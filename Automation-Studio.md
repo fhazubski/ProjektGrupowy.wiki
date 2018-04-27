@@ -16,4 +16,3 @@
 2. Klikamy prawym przyciskiem odpowiedni moduł -> "Connect".
 3. Jeżeli nazwa połączenia jest pogrubiona to połączenie jest aktywne.
 4. Klikamy przycisk "Transfer" na pasku i czekamy.
-5. Uruchamiamy VNC oraz łączymy się z adresem 127.0.0.1:5900 lub 127.0.0.1:5901
