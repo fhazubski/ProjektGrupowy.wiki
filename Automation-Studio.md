@@ -26,11 +26,11 @@ Jeżeli dobrze zgaduję należy wgrać program do PLC a przez VNC spróbować po
 * Otwieramy plik z kodem
 * Klikamy ikonkę "Monitor"
 * W okienku po prawej stronie klikamy prawym -> "Insert Variable" i wybieramy interesujące nas zmienne
-* W tym oknie możemy także modyfikować zmienne w programie - o ile oczywiście program ich zaraz nie nadpisze. Czyli np. wyjść w ten sposób raczej nie ustawimy, ale ustawimy zmienne od których zależy wartość wyjść.
+* W tym oknie możemy także modyfikować zmienne w programie - o ile oczywiście program ich zaraz nie nadpisze. Czyli np. wyjść w ten sposób raczej nie ustawimy, ale ustawimy zmienne od których zależy wartość wyjść
 
 ### Ręczna modyfikacja wyjść
 
 1. Ustawiamy konfigurację na PLC
 1. W zakładce "Physical View" wybieramy odpowiedni moduł. Powinien to być "X20DC4395"
 1. Wpisujemy wartości interesujących nas wyjść
-1. Zmienne programu możemy modyfikować w okienku "Watch".
+1. Zmienne programu możemy modyfikować w okienku "Watch"
