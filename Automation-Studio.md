@@ -1,5 +1,6 @@
 ### Łączenie się z symulacją poprzez VNC lokalnie, na jednym komputerze
 
+1. W Configuration View ustawiamy odpowiednią konfigurację jako aktywną.
 1. Klikamy u góry "Online" -> "Settings..."
 2. Klikamy prawym przyciskiem "ARsim_TCPIP" -> "Connect". Destination IP address powinien mieć wartość "127.0.0.1"
 3. Jeżeli nazwa połączenia jest pogrubiona to połączenie jest aktywne.
@@ -12,6 +13,7 @@ Jeżeli dobrze zgaduję należy wgrać program do PLC a przez VNC spróbować po
 
 ### Wgrywanie programu do PLC
 
+1. W Configuration View ustawiamy odpowiednią konfigurację jako aktywną.
 1. Klikamy u góry "Online" -> "Settings..."
 2. Klikamy prawym przyciskiem odpowiedni moduł -> "Connect".
 3. Jeżeli nazwa połączenia jest pogrubiona to połączenie jest aktywne.
