@@ -18,3 +18,10 @@ Jeżeli dobrze zgaduję należy wgrać program do PLC a przez VNC spróbować po
 2. Klikamy prawym przyciskiem odpowiedni moduł -> "Connect".
 3. Jeżeli nazwa połączenia jest pogrubiona to połączenie jest aktywne.
 4. Klikamy przycisk "Transfer" na pasku i czekamy.
+
+
+### Nie działa "View" -> "Debug Windows" -> "Watch"
+
+* W zakładce "Physical View" dwa razy klikamy pierwszy element i upewniamy się, że w "Cyclic #1 - [100 ms]" jest nasz program. Jeśli nie to klikamy prawym -> "Add Object..."
+* Otwieramy plik z kodem
+* Klikamy ikonkę "Monitor"
