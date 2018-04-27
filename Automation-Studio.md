@@ -8,7 +8,7 @@
 
 ### Łączenie się z symulacją poprzez VNC w sieci lokalnej
 
-???
+Jeżeli dobrze zgaduję należy wgrać program do PLC a przez VNC spróbować połączyć się poprzez adres VNC, czyli "Destination IP address" widoczny przy naszym PLC.
 
 ### Wgrywanie programu do PLC
 
