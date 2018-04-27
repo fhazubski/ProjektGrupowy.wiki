@@ -1,0 +1,1 @@
+Tutaj można znaleźć i zamieszczać różne przydatne informacje
