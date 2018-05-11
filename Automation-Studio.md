@@ -23,6 +23,8 @@ Jeżeli dobrze zgaduję należy wgrać program do PLC a przez VNC spróbować po
 ### Aktualna wartość zmiennych programu (Brak okienka "Watch")
 
 * W zakładce "Physical View" dwa razy klikamy pierwszy element i upewniamy się, że w "Cyclic #1 - [100 ms]" jest nasz program. Jeśli nie to klikamy prawym -> "Add Object..."
+* Zapisujemy (CTRL + S)
+* Klikamy ikonkę "Transfer" i wgrywamy program
 * Otwieramy plik z kodem
 * Klikamy ikonkę "Monitor"
 * W okienku po prawej stronie klikamy prawym -> "Insert Variable" i wybieramy interesujące nas zmienne
